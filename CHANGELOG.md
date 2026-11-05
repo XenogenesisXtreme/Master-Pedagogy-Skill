@@ -20,6 +20,8 @@
 
 This release names the merged exam-profile edition v6-c3.8 and aligns the skill metadata and repository documentation with that release. It retains the teaching features and helpers described below; the version-label update does not itself change runtime behavior.
 
+The current v6-c3.8 line now also enables the Intuitive Mastery execution layer by default without replacing the existing FHP, exam-profile, mastery-gate, or video systems.
+
 ### Release notes
 
 - Standardized the active skill identity and documentation on **v6-c3.8**.
@@ -37,6 +39,9 @@ This release names the merged exam-profile edition v6-c3.8 and aligns the skill 
 - **MPVE roadmap Step 3:** added bearer-token authentication, per-IP request throttling, strict JSON field/type/size limits, protected MP4 downloads with path confinement, and TLS-plus-a-minimum-32-character-token requirements for non-loopback binds; the client now supports tokens and rejects sending them over remote plaintext HTTP.
 - Added terminal request redaction (including legacy-row cleanup), SHA-256 idempotency-key storage with a versioned migration, 30-day configurable terminal-job/artifact retention, periodic orphan cleanup, and public response projections that omit learner payloads and host filesystem paths.
 - Validation for this step: focused MPVE engine/server/client suites pass **32/32** tests, the full repository suite passes **65/65** tests, and a live process smoke test verified token enforcement and fail-closed remote binding.
+- Added the default intuition → physical understanding → concept → equation → application → mastery loop for all subjects.
+- Added a tested numerical-problem protocol, five-level evidence-based progression, stable error taxonomy, and targeted remediation seeds.
+- Extended `LearnerState` guidance with teaching style, difficulty level, problem-solving strengths, and diagnosed misconception categories.
 
 ## v5 / c2.3 — Conditional Hobby-Based Analogy Rules (Historical; included in v6-c3.8)
 
