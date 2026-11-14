@@ -20,6 +20,7 @@ The skill is designed for agent clients that can load `SKILL.md` (including Clau
 - **Four learning modes:** Standard Tutorial, Narrative Quest, FORGE / Hybrid ELI10, and confirmed Floathead Physics (FHP) Mode.
 - **Adaptive mastery workflow:** prerequisite audits, incremental sub-units, quizzes, hints, remedial loops, support mode, and mastery gates.
 - **Default Intuitive Mastery:** intuition → physical understanding → concept → equation → application → mastery, with focused micro-lessons, transparent problem solving, error diagnosis, and five evidence-based difficulty levels.
+- **Exam-aware study planning:** official-scope checks, chapter-by-chapter familiarity intake, separate scope/readiness labels, and adaptive dated schedules built around the exam date.
 - **Learner controls:** a complete shortcut command system for changing explanations, visuals, difficulty, review, exam practice, video, and learning mode without bypassing mastery gates. Commands include `why`, `visual`, `analogy`, `formal`, `hint`, `simpler`, `harder`, `review`, `exam mode`, `recap`, `video`, and `fhp`.
 - **Persistent-state specification:** a canonical `LearnerState` schema for preferences, exam goals, mastery evidence, misconceptions, review scheduling, and session continuity.
 - **Gamification:** XP, levels, streaks, combos, badges, Boss Battles and Rematches, branching paths, Scientist / Explorer Cards, and spaced review.
@@ -119,7 +120,7 @@ The `Remedial` document is updated after every diagnosed mistake with the region
 Read [`SKILL.md`](SKILL.md) first. For a new topic, the intended flow is:
 
 1. Initialize or resume learner state; choose an exam profile, subject, and one of **Standard Tutorial**, **Narrative Quest**, **FORGE / Hybrid ELI10**, or **FHP**.
-2. For a new chapter, connect NotebookLM and select the learner’s regional IANA timezone for timestamps.
+2. When an exam syllabus and date are supplied, verify official scope, collect chapter familiarity, and build the dated study route using [`references/exam_planning_workflow.md`](references/exam_planning_workflow.md). Otherwise, for a new chapter connect NotebookLM and select the learner’s regional IANA timezone for timestamps.
 3. Audit prerequisites and agree on the learning route.
 4. Teach one sub-unit at a time, using appropriate visualizations and examples.
 5. Update the per-unit theory document and synchronize the chapter notebook after each sub-unit.
