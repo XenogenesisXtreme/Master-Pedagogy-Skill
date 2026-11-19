@@ -21,7 +21,8 @@ The skill is designed for agent clients that can load `SKILL.md` (including Clau
 - **Adaptive mastery workflow:** prerequisite audits, incremental sub-units, quizzes, hints, remedial loops, support mode, and mastery gates.
 - **Default Intuitive Mastery:** intuition → physical understanding → concept → equation → application → mastery, with focused micro-lessons, transparent problem solving, error diagnosis, and five evidence-based difficulty levels.
 - **Exam-aware study planning:** official-scope checks, chapter-by-chapter familiarity intake, separate scope/readiness labels, and adaptive dated schedules built around the exam date.
-- **Learner controls:** a complete shortcut command system for changing explanations, visuals, difficulty, review, exam practice, video, and learning mode without bypassing mastery gates. Commands include `why`, `visual`, `analogy`, `formal`, `hint`, `simpler`, `harder`, `review`, `exam mode`, `recap`, `video`, and `fhp`.
+- **Writing integrity support:** source-scoped originality review and natural-voice revision that preserves citations; not a Turnitin-equivalent scan and never detector evasion.
+- **Learner controls:** a complete shortcut command system for changing explanations, visuals, difficulty, review, exam practice, video, writing support, and learning mode without bypassing mastery gates. Commands include `why`, `visual`, `analogy`, `formal`, `hint`, `simpler`, `harder`, `review`, `exam mode`, `recap`, `check originality`, `revise naturally`, `video`, and `fhp`.
 - **Persistent-state specification:** a canonical `LearnerState` schema for preferences, exam goals, mastery evidence, misconceptions, review scheduling, and session continuity.
 - **Gamification:** XP, levels, streaks, combos, badges, Boss Battles and Rematches, branching paths, Scientist / Explorer Cards, and spaced review.
 - **Visual support:** renderer-safe Mermaid mind maps and skill trees, plus instructions to create and check actual diagrams when rendering is available.
@@ -74,6 +75,8 @@ Commands are case-insensitive. They change the current presentation or learning 
 | `video fhp` | Request the optional FHP video style, subject to the completed written-derivation gate. |
 
 The mode selector presents **Standard Tutorial**, **Narrative Quest**, **FORGE / Hybrid ELI10**, and **FHP** as separate choices. Selecting FORGE does not remove or replace any other mode. Video commands are optional supplements and never replace written teaching or a mastery check.
+
+For writing support, `check originality` compares a draft only with sources that are actually available (learner-provided materials and, when permitted, public web sources); `revise naturally` improves clarity while preserving the learner's meaning, evidence, and voice. Neither command claims exhaustive database coverage or helps bypass detection systems.
 
 ## LearnerState and persistence
 
