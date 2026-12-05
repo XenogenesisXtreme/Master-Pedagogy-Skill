@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-05 — mvpe branch companion and FORGE updates
+
+### Added
+
+- Added **FORGE / Hybrid ELI10** as a selectable learning mode alongside Standard Tutorial, Narrative Quest, and confirmed FHP Mode.
+- Added the FORGE five-layer teaching ladder: Intuitive Foundation, Scientific Understanding, First-Principles Construction, Exam Mastery, and Advanced Challenge.
+- Added FORGE shortcut aliases: `forge`, `hybrid eli10`, and `the forge`, with the required opening identity line: **“Powered by FORGE — an adaptive mastery-learning engine.”**
+- Added the NotebookLM chapter companion workflow on the `mvpe` branch: one unique notebook per chapter, separately timestamped unit theory documents, Cheat Sheet, Problem Set, and living `Remedial` document.
+- Added regional timestamps, preserved resolved remedial history, local Markdown artifacts, and optional PDF exports through `scripts/notebooklm_documents.py`.
+- Documented the complete shortcut-command system and NotebookLM workflow in `README.md`.
+
+### Preserved behavior
+
+- Existing MPS agents, prerequisite audits, mastery gates, remedial loops, branching choices, exam profiles, gamification, FHP safeguards, and MPVE video boundaries remain unchanged.
+- NotebookLM synchronization remains a host-browser capability; local lesson artifacts remain the canonical fallback when NotebookLM is unavailable.
+
 ## v6-c3.8 — Exam-Aware Mastery and Learner Controls (Current Version)
 
 This release names the merged exam-profile edition v6-c3.8 and aligns the skill metadata and repository documentation with that release. It retains the teaching features and helpers described below; the version-label update does not itself change runtime behavior.
