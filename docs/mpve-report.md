@@ -24,7 +24,7 @@ The engine is intentionally smaller and tailored to MPS:
 
 1. `scripts/mpve_engine.py` validates structured learning context, creates a storyboard through the existing `video_explainer` contract, persists job state, deduplicates canonical requests, calls the existing hybrid renderer, and returns artifact metadata.
 2. `scripts/mpve_server.py` exposes `POST /videos`, `GET /videos/{job_id}`, and `GET /videos/{job_id}/result` through a dependency-light local HTTP adapter.
-3. `skills/mpve/SKILL.md` packages the MPS/MPVE boundary and operating workflow for agent use.
+3. `skills/mpve/MPVE.md` packages the MPS/MPVE boundary and operating workflow for agent use.
 4. `docs/mpve-api.md` documents setup and request/response examples.
 5. `docs/mpve-integration.md` provides ChatGPT adapter pseudocode and error/fallback rules.
 
