@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verified lesson-to-video planning pipeline for Master Pedagogy v6-c3.8.
+"""Verified lesson-to-video planning pipeline for Master Pedagogy v7-c1.05.
 
 The pipeline keeps lesson claims and physics assets supplied by the lesson,
 then creates a validated storyboard for an external video backend or a static

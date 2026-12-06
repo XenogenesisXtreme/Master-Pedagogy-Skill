@@ -1,4 +1,4 @@
-# Master Pedagogy Skill v6-c3.8
+# Master Pedagogy Skill v7-c1.05
 
 <p align="center">
   <img src="assets/brand/mps-brain-cog-banner.png" alt="Master Pedagogy System — Powered by FORGE banner" width="100%">

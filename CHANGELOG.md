@@ -1,5 +1,18 @@
 # Changelog
 
+## v7-c1.05 — Unified MPS / MPVE Release (Current Version)
+
+This release promotes the integrated `mvpe` branch as the v7-c1.05 baseline and unifies it with `main`. It combines the mature MPS teaching system with FORGE, NotebookLM chapter companions, MPVE production infrastructure, and the main-branch learning improvements.
+
+### Included
+
+- Unified Intuitive Mastery, exam-aware study planning, responsible writing support, combo progression, and retry-safe MPVE behavior.
+- Retained FORGE / Hybrid ELI10, FHP, Narrative Quest, Standard Tutorial, mastery gates, remedial tracking, and learner controls.
+- Retained NotebookLM chapter packages with per-unit theory documents, Cheat Sheet, Problem Set, living Remedial history, regional timestamps, and PDF exports.
+- Retained secure MPVE serving, durable job state, idempotency, retry handling, QA, captions, narration, Remotion-first rendering, and deterministic fallbacks.
+- Standardized the minimal purple-and-gold brain-cog logo and matching repository banner.
+- Reconciled the branch histories so `main` can track the complete v7-c1.05 tree.
+
 ## 2026-12-05 — mvpe branch companion and FORGE updates
 
 ### Added
@@ -16,11 +29,11 @@
 - Existing MPS agents, prerequisite audits, mastery gates, remedial loops, branching choices, exam profiles, gamification, FHP safeguards, and MPVE video boundaries remain unchanged.
 - NotebookLM synchronization remains a host-browser capability; local lesson artifacts remain the canonical fallback when NotebookLM is unavailable.
 
-## v6-c3.8 — Exam-Aware Mastery and Learner Controls (Current Version)
+## v6-c3.8 — Exam-Aware Mastery and Learner Controls (Historical)
 
-This release names the merged exam-profile edition v6-c3.8 and aligns the skill metadata and repository documentation with that release. It retains the teaching features and helpers described below; the version-label update does not itself change runtime behavior.
+This historical release named the merged exam-profile edition v6-c3.8 and aligned the skill metadata and repository documentation with that release. It retains the teaching features and helpers described below; the version-label update does not itself change runtime behavior.
 
-The current v6-c3.8 line now also enables the Intuitive Mastery execution layer by default without replacing the existing FHP, exam-profile, mastery-gate, or video systems.
+The v6-c3.8 line also enabled the Intuitive Mastery execution layer by default without replacing the existing FHP, exam-profile, mastery-gate, or video systems.
 
 ### Release notes
 
@@ -48,7 +61,7 @@ The current v6-c3.8 line now also enables the Intuitive Mastery execution layer 
 - Fixed combo progression so the 1.5x expiry no longer resets a continuing quick-clear streak before it can reach the four-clear 2.0x tier.
 - Fixed MPVE deduplication so failed requests can be retried; optional idempotency keys now deduplicate identical retries and reject reuse with different request content.
 
-## v5 / c2.3 — Conditional Hobby-Based Analogy Rules (Historical; included in v6-c3.8)
+## v5 / c2.3 — Conditional Hobby-Based Analogy Rules (Historical; retained in v7-c1.05)
 
 This release updates the Master Pedagogy skill with mode-aware personalization, stronger first-principles learning workflows, and expanded interactive learning mechanics.
 

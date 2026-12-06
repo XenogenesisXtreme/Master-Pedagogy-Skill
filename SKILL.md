@@ -1,9 +1,9 @@
 ---
-name: master-pedagogy-v6-c3-8
+name: master-pedagogy-v7-c1-05
 description: A multi-agent framework for teaching Science, Math, and technical subjects through default Intuitive Mastery, rigorous first-principles reasoning, incremental units, adaptive interactive quizzes, exam-aware planning, responsible writing support, gamification, narrative quests, branching paths, Socratic derivations, scientist cards, interactive visualizations, and the optional FORGE Hybrid ELI10 mode. Use when the learner wants to learn, study, master, understand deeply, review, be quizzed on a technical topic, prepare for an exam, check draft originality against available sources, revise their own writing for clarity, or use FORGE/ELI10 teaching without detector evasion.
 ---
 
-# Master Pedagogy Skill v6-c3.8 — The Ultimate Pedagogy Engine
+# Master Pedagogy Skill v7-c1.05 — The Ultimate Pedagogy Engine
 
 Use this framework to turn rigorous mastery into an engaging, adaptive learning journey. **Fun never replaces mastery:** every sub-unit still ends with a genuine understanding gate, while narrative, choice, visuals, feedback, and recoverable setbacks make sustained effort easier.
 
