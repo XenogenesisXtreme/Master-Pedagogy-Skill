@@ -1,9 +1,9 @@
 # Master Pedagogy Skill v6-c3.8
 
 <p align="center">
-  <img src="assets/brand/master-pedagogy-system-banner.png" alt="Master Pedagogy System banner" width="100%">
+  <img src="assets/brand/mps-brain-cog-banner.png" alt="Master Pedagogy System — Powered by FORGE banner" width="100%">
   <br>
-  <img src="assets/brand/master-pedagogy-system-icon.png" alt="Master Pedagogy System icon" width="112">
+  <img src="assets/brand/mps-brain-cog-logo.png" alt="Master Pedagogy System brain-cog logo" width="112">
 </p>
 
 An adaptive, mastery-gated tutoring framework for Science, Mathematics, and technical subjects. It combines first-principles teaching with exam-aware curricula, interactive learning mechanics, narrative options, and reusable helper scripts.

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+  <title id="title">Master Pedagogy System — Powered by FORGE</title>
+  <desc id="desc">A purple and gold brain inside a cog beside the Master Pedagogy System wordmark.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080711"/>
+      <stop offset="0.5" stop-color="#17102d"/>
+      <stop offset="1" stop-color="#090812"/>
+    </linearGradient>
+    <linearGradient id="violetGlow" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#6d1dff" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#a23cff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#d99bff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffc94a" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#ffb52e" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ffd978" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8e38ff" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#a55cff"/>
+      <stop offset="0.65" stop-color="#ffc43d"/>
+      <stop offset="1" stop-color="#ffc43d" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="42"/></filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="20" stdDeviation="22" flood-color="#000" flood-opacity="0.55"/></filter>
+  </defs>
+  <rect width="1600" height="560" rx="28" fill="url(#bg)"/>
+  <ellipse cx="285" cy="290" rx="320" ry="260" fill="url(#violetGlow)" filter="url(#blur)"/>
+  <ellipse cx="1180" cy="250" rx="420" ry="300" fill="url(#goldGlow)" filter="url(#blur)"/>
+  <path d="M0 456 C340 390 470 482 760 420 C1040 360 1260 410 1600 310" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="2"/>
+  <path d="M0 472 C340 406 470 498 760 436 C1040 376 1260 426 1600 326" fill="none" stroke="#ffffff" stroke-opacity="0.025" stroke-width="2"/>
+  <g filter="url(#shadow)">
+    <rect x="70" y="70" width="410" height="420" rx="32" fill="#0c0b16" stroke="#ffffff" stroke-opacity="0.09"/>
+    <image x="110" y="100" width="330" height="330" preserveAspectRatio="xMidYMid meet" xlink:href="mps-brain-cog-logo.png"/>
+  </g>
+  <g transform="translate(585 126)">
+    <text x="0" y="36" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="7">MASTER PEDAGOGY</text>
+    <text x="0" y="144" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="86" font-weight="800" letter-spacing="2">SYSTEM</text>
+    <rect x="3" y="177" width="760" height="3" rx="2" fill="url(#line)"/>
+    <text x="4" y="222" fill="#d8d1ed" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" letter-spacing="5">FIRST PRINCIPLES • INTUITION • MASTERY</text>
+    <text x="4" y="290" fill="#a996cf" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="2">A rigorous learning engine for science, mathematics, and technical mastery.</text>
+    <g transform="translate(4 334)">
+      <rect width="282" height="52" rx="26" fill="#171126" stroke="#bc7cff" stroke-opacity="0.65"/>
+      <circle cx="29" cy="26" r="7" fill="#ffbd38"/>
+      <text x="51" y="33" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="3">POWERED BY FORGE</text>
+    </g>
+  </g>
+  <text x="1510" y="520" text-anchor="end" fill="#ffffff" fill-opacity="0.35" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="3">MPS v6-c3.8</text>
+</svg>
