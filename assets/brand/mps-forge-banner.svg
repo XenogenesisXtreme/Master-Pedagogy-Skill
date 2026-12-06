@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+  <title id="title">Master Pedagogy Skill — Powered by FORGE</title>
+  <desc id="desc">A futuristic purple and gold banner for an adaptive mastery-learning engine.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09051a"/>
+      <stop offset="0.48" stop-color="#21104d"/>
+      <stop offset="1" stop-color="#4a1d4f"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="28%" cy="48%" r="48%">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".32"/>
+      <stop offset=".52" stop-color="#7e22ce" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#7e22ce" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7ad"/>
+      <stop offset=".25" stop-color="#facc15"/>
+      <stop offset=".7" stop-color="#d97706"/>
+      <stop offset="1" stop-color="#fff1a8"/>
+    </linearGradient>
+    <linearGradient id="violetGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c084fc"/>
+      <stop offset=".55" stop-color="#facc15"/>
+      <stop offset="1" stop-color="#fff7ad"/>
+    </linearGradient>
+    <filter id="glowGold" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowViolet" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#d8b4fe" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="560" rx="40" fill="url(#bg)"/>
+  <rect x="24" y="24" width="1552" height="512" rx="28" fill="url(#grid)"/>
+  <rect width="1600" height="560" rx="40" fill="url(#halo)"/>
+
+  <!-- Ambient constellation and forge sparks -->
+  <g fill="#facc15" opacity=".8" filter="url(#glowGold)">
+    <circle cx="1230" cy="92" r="4"/><circle cx="1310" cy="150" r="3"/><circle cx="1430" cy="82" r="5"/>
+    <circle cx="1490" cy="238" r="3"/><circle cx="1198" cy="410" r="4"/><circle cx="1370" cy="458" r="3"/>
+  </g>
+  <g stroke="#c084fc" stroke-opacity=".35" fill="none">
+    <path d="M1030 74C1200 142 1270 28 1460 132"/>
+    <path d="M1080 458C1240 360 1350 530 1530 394"/>
+  </g>
+
+  <!-- MPS orbital mark -->
+  <g transform="translate(112 86)">
+    <circle cx="194" cy="194" r="154" fill="#0c0824" fill-opacity=".8" stroke="#5b21b6" stroke-width="18"/>
+    <circle cx="194" cy="194" r="150" fill="none" stroke="#c084fc" stroke-opacity=".5" stroke-width="3"/>
+    <ellipse cx="194" cy="194" rx="186" ry="78" transform="rotate(-28 194 194)" fill="none" stroke="url(#gold)" stroke-width="12" filter="url(#glowGold)"/>
+    <ellipse cx="194" cy="194" rx="180" ry="72" transform="rotate(28 194 194)" fill="none" stroke="#a855f7" stroke-opacity=".7" stroke-width="5"/>
+    <path d="M99 267V121h28l67 82 67-82h28v146h-34v-93l-59 72h-4l-59-72v93zm195 0V121h39c46 0 70 24 70 62s-27 62-72 62h-4v22zm34-112v61h5c23 0 35-12 35-31s-12-30-35-30z" fill="#fffdf5"/>
+    <circle cx="352" cy="91" r="16" fill="url(#gold)" filter="url(#glowGold)"/>
+    <path d="M194 28l8 20 20 8-20 8-8 20-8-20-20-8 20-8z" fill="#fff7ad" filter="url(#glowGold)"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(540 150)">
+    <text x="0" y="0" dominant-baseline="hanging" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="6" fill="#fffdf5">MASTER PEDAGOGY</text>
+    <rect x="4" y="100" width="680" height="3" rx="2" fill="url(#violetGold)"/>
+    <text x="4" y="135" dominant-baseline="hanging" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="29" font-weight="700" letter-spacing="8" fill="#facc15">RIGOR • INTUITION • MASTERY</text>
+    <text x="6" y="205" dominant-baseline="hanging" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="27" fill="#e9d5ff">An adaptive engine for understanding that lasts.</text>
+    <g transform="translate(4 292)">
+      <rect width="290" height="58" rx="29" fill="#6d28d9" fill-opacity=".32" stroke="#c084fc" stroke-opacity=".8"/>
+      <circle cx="34" cy="29" r="8" fill="#facc15" filter="url(#glowGold)"/>
+      <text x="58" y="20" dominant-baseline="hanging" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="3" fill="#fff7ad">POWERED BY FORGE</text>
+    </g>
+  </g>
+
+  <path d="M70 474C280 360 400 500 604 404s320-112 516-8 290 12 430-88" fill="none" stroke="url(#violetGold)" stroke-width="5" opacity=".72" filter="url(#glowViolet)"/>
+  <circle cx="1460" cy="364" r="7" fill="#facc15" filter="url(#glowGold)"/>
+  <circle cx="1490" cy="364" r="7" fill="#c084fc"/>
+  <circle cx="1520" cy="364" r="7" fill="#fff7ad"/>
+</svg>

@@ -1,7 +1,7 @@
 # Master Pedagogy Skill v6-c3.8
 
 <p align="center">
-  <img src="assets/brand/master-pedagogy-system-banner.png" alt="Master Pedagogy System banner" width="100%">
+  <img src="assets/brand/mps-forge-banner.png" alt="Master Pedagogy — Powered by FORGE banner" width="100%">
   <br>
   <img src="assets/brand/master-pedagogy-system-icon.png" alt="Master Pedagogy System icon" width="112">
 </p>
