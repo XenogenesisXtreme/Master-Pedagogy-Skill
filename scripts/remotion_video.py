@@ -69,6 +69,9 @@ def render_remotion(storyboard: Storyboard, output_path: str | Path, *, caption_
         duration = sum(scene.duration for scene in storyboard.scenes)
         frames = max(1, duration * 30)
         command = ["npx", "remotion", "render", "src/main.jsx", "MPVE", str(output), f"--props={props_path}", f"--frames=0-{frames - 1}", "--codec=h264", "--pixel-format=yuv420p", "--log=error"]
+        browser = shutil.which("chromium") or shutil.which("google-chrome")
+        if browser:
+            command.extend(["--browser-executable", browser])
         subprocess.run(command, cwd=root, check=True)
         if not output.exists() or output.stat().st_size == 0:
             raise RuntimeError("Remotion completed without producing an MP4")

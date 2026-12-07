@@ -67,6 +67,8 @@ curl http://127.0.0.1:8787/videos/mps-abc123/result
 
 The result includes a relative `result.artifact` URL when the Remotion or deterministic local renderer succeeds, selected provider, duration, aspect ratio, audio flag, errors, quality gates, and artifact-availability indicators. It omits host filesystem paths. Download the MP4 with `GET /videos/{job_id}/artifact`; this route follows the service's bearer-token policy (tokens are mandatory when configured) and only serves a completed MP4 resolved inside that job's directory. A result request before completion returns `409`.
 
+Narration muxing never trims the supplied audio: if TTS runs longer than the visual timeline, MPVE extends the final video frame and reserves a 0.75-second end hold. Caption timings can be scaled to the measured narration duration.
+
 When `caption_words` is supplied, each word must contain `text`, `start_ms`, and `end_ms`. MPVE writes SRT, WebVTT, and JSON timing sidecars under the job directory; the API reports available formats without disclosing local paths. `caption_direction` accepts `auto`, `ltr`, or `rtl`.
 
 Before a job becomes `completed`, MPVE runs real post-render QA: ffprobe decoding, video stream, provider-specific dimension and frame-rate checks, duration validation, and four representative frame extractions. The API returns `result.qa` without filesystem paths or raw ffprobe output and indicates whether a final review is available. Invalid bytes or failed media checks produce a failed job even when a file exists.

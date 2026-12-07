@@ -34,12 +34,20 @@ function escapeMath(value) {
 
 function mathHtml(value) {
   let text = String(value || '').trim();
+  const fractions = [];
+  text = text.replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, (_, numerator, denominator) => {
+    fractions.push([numerator, denominator]);
+    return `@@FRACTION${fractions.length - 1}@@`;
+  });
   text = text.replace(/\\([A-Za-z]+)/g, (_, name) => greek[name] || name);
   text = text.replace(/\\cdot/g, ' · ').replace(/\\times/g, ' × ').replace(/\\left|\\right/g, '');
   text = escapeMath(text).replace(/\^\{([^}]+)\}/g, '<sup>$1</sup>').replace(/\^([A-Za-z0-9]+)/g, '<sup>$1</sup>');
   text = text.replace(/_\{([^}]+)\}/g, '<sub>$1</sub>').replace(/_([A-Za-z0-9]+)/g, '<sub>$1</sub>');
   text = text.replace(/\b(F|V|v|a|m|I|R|T|p|E|K|ρ|σ)(fluid|displaced|net|max|min|initial|final)\b/g, '$1<sub>$2</sub>');
-  text = text.replace(/\\frac\{([^{}]+)\}\{([^{}]+)\}/g, '<span class="math-frac"><span>$1</span><span>$2</span></span>');
+  text = text.replace(/@@FRACTION(\d+)@@/g, (_, index) => {
+    const [numerator, denominator] = fractions[Number(index)];
+    return `<span class="math-frac"><span>${escapeMath(numerator)}</span><span>${escapeMath(denominator)}</span></span>`;
+  });
   return text;
 }
 
@@ -101,8 +109,9 @@ function HydrostaticVisual({visual, progress}) {
       {phase === 3 ? <div style={{position:'absolute', left:80, top:350, color:palette.yellow, fontSize:22}}>Double h → double added pressure.</div> : null}
     </> : <div style={{position:'absolute', left:30, top:52, width:540, height:300, border:`2px solid ${palette.violet}`, borderRadius:16, background:'rgba(16,26,53,.95)', padding:26, fontFamily:'Courier New, monospace', color:palette.text, fontSize:24, lineHeight:1.55}}>
       <div style={{color:palette.cyan}}>function pressure(depth) {'{'}</div>
-      <div style={{paddingLeft:28, color:palette.yellow}}>return P0 + rho * g * depth</div>
+      <div style={{paddingLeft:28, color:palette.yellow}}>return pressureFromDepth(depth)</div>
       <div style={{color:palette.cyan}}>{'}'}</div>
+      <div style={{marginTop:8}}><Equation lines={['P = P₀ + ρgh']} /></div>
       <div style={{marginTop:22, color:palette.muted, fontFamily:'Arial', fontSize:22}}>A useful analogy: each extra layer is another input contributing to the total. But the physics model still depends on the fluid assumptions.</div>
     </div>}
   </div>;
@@ -130,10 +139,13 @@ function Captions({words=[]}) {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const now = frame / fps * 1000;
-  const active = words.find(w => w.start_ms <= now && now < w.end_ms);
+  const activeIndex = words.findIndex(w => w.start_ms <= now && now < w.end_ms);
   if (!words.length) return null;
-  return <div style={{position:'absolute', left:140, right:140, bottom:54, display:'flex', justifyContent:'center', gap:14, padding:'12px 20px', borderRadius:12, background:'rgba(3,5,13,.84)', fontFamily:'Arial', fontSize:30, fontWeight:700}}>
-    {words.map((word, i) => <span key={i} style={{color:active === word ? palette.yellow : (word.start_ms > now ? '#71809e' : palette.text)}}>{word.text}</span>)}
+  const center = activeIndex < 0 ? words.findIndex(w => w.start_ms > now) : activeIndex;
+  const start = Math.max(0, (center < 0 ? words.length - 1 : center) - 4);
+  const visible = words.slice(start, start + 9);
+  return <div style={{position:'absolute', left:180, right:180, bottom:42, display:'flex', flexWrap:'wrap', justifyContent:'center', gap:'4px 12px', padding:'12px 22px', borderRadius:12, background:'rgba(3,5,13,.88)', fontFamily:'Arial', fontSize:28, lineHeight:1.25, fontWeight:700, maxHeight:86, overflow:'hidden'}}>
+    {visible.map((word, i) => <span key={i} style={{color:word.start_ms <= now && now < word.end_ms ? palette.yellow : (word.start_ms > now ? '#71809e' : palette.text)}}>{word.text}</span>)}
   </div>;
 }
 
